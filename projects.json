@@ -110,7 +110,6 @@
   ]
 }
 {
-  "repos": [
     {
       "name": "ThePikachuN / ",
       "url": "https://github.com/Minecraft-Legacy-ML/Reimagined-MinecraftConsoles",
@@ -118,4 +117,5 @@
       "tag": "game/server"
     }
   ]
+"repos": [
 }
